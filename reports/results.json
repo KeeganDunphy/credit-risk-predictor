@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "records": 1000,
+    "train": 600,
+    "validation": 200,
+    "test": 200,
+    "threshold": 0.2,
+    "penalty": 0.001,
+    "test_auc": 0.7874,
+    "test_brier": 0.1626,
+    "test_metrics": {
+      "tp": 51,
+      "fn": 9,
+      "fp": 61,
+      "tn": 79,
+      "recall": 0.85,
+      "precision": 0.4554,
+      "cost_units": 106,
+      "accuracy": 0.65
+    },
+    "approve_all_cost": 300,
+    "flag_all_cost": 140
+  },
+  "validation_selection": "Minimize 5 \u00d7 missed bad-credit cases + 1 \u00d7 flagged good-credit cases, on validation only. Model fit on training only.",
+  "features": [
+    "checking-account category",
+    "duration",
+    "credit history",
+    "credit amount",
+    "savings category",
+    "employment category",
+    "installment rate"
+  ],
+  "excluded_attributes": "Age, personal-status/sex, foreign-worker status and other unused fields are excluded. Exclusion alone does not establish fairness.",
+  "coefficients": [
+    {
+      "feature": "duration_months",
+      "weight": 0.336
+    },
+    {
+      "feature": "credit_amount",
+      "weight": 0.217
+    },
+    {
+      "feature": "installment_rate",
+      "weight": 0.3135
+    },
+    {
+      "feature": "attribute_1=A12",
+      "weight": -0.5996
+    },
+    {
+      "feature": "attribute_1=A13",
+      "weight": -0.6807
+    },
+    {
+      "feature": "attribute_1=A14",
+      "weight": -1.7054
+    },
+    {
+      "feature": "attribute_3=A31",
+      "weight": 0.2021
+    },
+    {
+      "feature": "attribute_3=A32",
+      "weight": -0.335
+    },
+    {
+      "feature": "attribute_3=A33",
+      "weight": -0.1391
+    },
+    {
+      "feature": "attribute_3=A34",
+      "weight": -0.8928
+    },
+    {
+      "feature": "attribute_6=A62",
+      "weight": 0.1013
+    },
+    {
+      "feature": "attribute_6=A63",
+      "weight": -0.5096
+    },
+    {
+      "feature": "attribute_6=A64",
+      "weight": -0.9248
+    },
+    {
+      "feature": "attribute_6=A65",
+      "weight": -1.1557
+    },
+    {
+      "feature": "attribute_7=A72",
+      "weight": 0.3965
+    },
+    {
+      "feature": "attribute_7=A73",
+      "weight": 0.0621
+    },
+    {
+      "feature": "attribute_7=A74",
+      "weight": -0.4942
+    },
+    {
+      "feature": "attribute_7=A75",
+      "weight": 0.1447
+    }
+  ],
+  "source": "Hofmann, H. (1994). Statlog (German Credit Data). UCI. DOI: 10.24432/C5NC77. CC BY 4.0.",
+  "checks": {
+    "split_disjoint": true,
+    "train_only_encoding": true,
+    "finite_probabilities": true,
+    "positive_class_is_bad_credit": true
+  },
+  "limitations": [
+    "Historical small dataset; not suitable for real credit decisions.",
+    "No fairness audit, external validation, or causal explanation.",
+    "Probability calibration is not established by a Brier score alone.",
+    "Cost units are illustrative; no dollar savings claimed."
+  ]
+}

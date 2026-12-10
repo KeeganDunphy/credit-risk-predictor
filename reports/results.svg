@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 348" role="img" aria-labelledby="title description">
+<title id="title">Test outcomes at the validation-selected 20% cutoff</title>
+<desc id="description">Number of records. Bars start at zero. Higher-risk cases flagged: 51. Higher-risk cases missed: 9. Lower-risk cases flagged: 61. Lower-risk cases unflagged: 79</desc>
+<rect width="820" height="348" rx="8" fill="#f6f4ee"/>
+<text x="24" y="32" fill="#203d35" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Test outcomes at the validation-selected 20% cutoff</text>
+<text x="24" y="54" fill="#56665e" font-family="Arial,sans-serif" font-size="13">Number of records · shared zero-based scale</text>
+<text x="24" y="84" fill="#203d35" font-family="Arial,sans-serif" font-size="14">Higher-risk cases flagged</text>
+<text x="790" y="84" text-anchor="end" fill="#203d35" font-family="Arial,sans-serif" font-size="14">51</text>
+<rect x="24" y="94" width="766" height="12" fill="#e2e6dc"/>
+<rect x="24" y="94" width="494.5" height="12" fill="#203d35"/>
+<text x="24" y="146" fill="#203d35" font-family="Arial,sans-serif" font-size="14">Higher-risk cases missed</text>
+<text x="790" y="146" text-anchor="end" fill="#203d35" font-family="Arial,sans-serif" font-size="14">9</text>
+<rect x="24" y="156" width="766" height="12" fill="#e2e6dc"/>
+<rect x="24" y="156" width="87.3" height="12" fill="#203d35"/>
+<text x="24" y="208" fill="#203d35" font-family="Arial,sans-serif" font-size="14">Lower-risk cases flagged</text>
+<text x="790" y="208" text-anchor="end" fill="#203d35" font-family="Arial,sans-serif" font-size="14">61</text>
+<rect x="24" y="218" width="766" height="12" fill="#e2e6dc"/>
+<rect x="24" y="218" width="591.5" height="12" fill="#203d35"/>
+<text x="24" y="270" fill="#203d35" font-family="Arial,sans-serif" font-size="14">Lower-risk cases unflagged</text>
+<text x="790" y="270" text-anchor="end" fill="#203d35" font-family="Arial,sans-serif" font-size="14">79</text>
+<rect x="24" y="280" width="766" height="12" fill="#e2e6dc"/>
+<rect x="24" y="280" width="766.0" height="12" fill="#203d35"/>
+</svg>
